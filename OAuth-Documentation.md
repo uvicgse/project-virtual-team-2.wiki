@@ -16,6 +16,6 @@ OAuth helps us in creating a secure passage for our access as compared to basic 
 ![after UI](https://user-images.githubusercontent.com/28711417/59329637-2ed8dc00-8ca4-11e9-8314-64038c913033.JPG)
 
 
-**Useful links for OAuth Implementation:**
+**Useful links for OAuth Implementation:**  
 1. [OAuth using Express](https://auth0.com/blog/securing-electron-applications-with-openid-connect-and-oauth-2/)
 2. [OAuth using npm 'electron-oauth2' package](https://github.com/mawie81/electron-oauth2)
