@@ -6,7 +6,7 @@ OAuth2.0 allows accessing the resources of the resource owner by enabling the cl
 **Why implement OAuth?**             
 OAuth helps us in creating a secure passage for our access as compared to basic authentication. Currently, VisualGit is encrypting the username & password and storing it in **data.json** which is not the most secure way to store user's credentials.
 
-**[OAuth Progress]**(https://github.com/uvicgse/project-virtual-team-2/issues/20)
+**[OAuth Progress](https://github.com/uvicgse/project-virtual-team-2/issues/20)**
 
 **Current UI of Application**    
 ![Before UI](https://user-images.githubusercontent.com/28711417/59329524-ede0c780-8ca3-11e9-813b-08cf37ef422f.png)
