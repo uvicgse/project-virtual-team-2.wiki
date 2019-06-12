@@ -1,12 +1,16 @@
-## Current Method of Authentication:
+**What is OAuth?**               
+OAuth stands for 'Open Authorization'. OAuth provides clients a "secure delegated access" to server resources on behalf of a resource owner. 
+OAuth2.0 allows accessing the resources of the resource owner by enabling the client applications on HTTP services such as GitHub and uses access tokens instead of client credentials.
+ 
 
-**Authentication Model**
+**Why implement OAuth?**             
+OAuth helps us in creating a secure passage for our access as compared to basic authentication. Currently, VisualGit is encrypting the username & password and storing it in **data.json** which is not the most secure way to store user's credentials.
 
-**UI of Application**
-![](https://drive.google.com/open?id=1zX80aw72XYuFeAfpRNt8O59QsXFTR9uT)
 
-## Implementing OAuth2:
+**Current UI of Application**    
+![Before UI](https://user-images.githubusercontent.com/28711417/59329524-ede0c780-8ca3-11e9-813b-08cf37ef422f.png)
 
-**Authentication Model**
 
-**UI of Application**
+**UI of Application with OAuth**   
+![after UI](https://user-images.githubusercontent.com/28711417/59329637-2ed8dc00-8ca4-11e9-8314-64038c913033.JPG)
+
