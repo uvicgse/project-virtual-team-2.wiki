@@ -1,6 +1,12 @@
-# OAuth2
-
 ## Current Method of Authentication:
 
+**Authentication Model**
 
-### Current UI of Application:
+**UI of Application**
+![](https://drive.google.com/open?id=1zX80aw72XYuFeAfpRNt8O59QsXFTR9uT)
+
+## Implementing OAuth2:
+
+**Authentication Model**
+
+**UI of Application**
