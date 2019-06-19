@@ -13,13 +13,16 @@
 
 ### Impediments
 * On drag over/end Graph Loading function was getting activated
-* **Solution:** Commented out the `prepareDontMissDND :  function()` in file _'add.repository.component.ts'_
+     * **Solution:** Commented out the `prepareDontMissDND :  function()` in file _'add.repository.component.ts'_
 
 ### Future work related to this issue
-* Highlight the target drop location when file is being dragged
+* Change the mouse cursor while grabbing and dragging the staged/unstaged files
+* Add 🚫 sign to mouse cursor while dragging outside of the file panel
 * Create functions on events including `dragenter`, `dragleave`, `dragover` & `drop` to create a more appealing UI
+* Highlight the target drop location when the file is being dragged
 
 ### Useful Articles  
 * [HTML Drag and Drop API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
 * [Getting the boundary of the Div container]( https://www.youtube.com/watch?v=MKpZadkuT-0)
+* [Mouse Cursor CSS](https://www.w3schools.com/cssref/tryit.asp?filename=trycss_cursor)
 * [Drag and Drop Tutorial](https://www.w3schools.com/html/html5_draganddrop.asp)
