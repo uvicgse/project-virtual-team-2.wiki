@@ -1,4 +1,4 @@
-This page mention all the things which could be dragged and dropped in Visual Git
+This page mention all the things which could be made draggable in Visual Git
 
 * Git Repository folder into Visual Git (works same as Open Local Repository)
 * Drag staged filed onto the graph to make commits
