@@ -11,7 +11,7 @@
 
 4. If the drag ends in the target location then move the files to the new location(or activate checkbox click)  
 
-5. Currently, event listeners have been added for `dragstart`, `drag` and `dragend`
+5. Currently, event listeners have been added for `dragstart`, `drag` and `dragend`   
 _The above code is in git.ts_
 
 
