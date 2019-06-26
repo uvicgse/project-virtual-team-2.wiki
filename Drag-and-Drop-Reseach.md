@@ -1,0 +1,1 @@
+This page mention all the things which could be dragged and dropped in Visual Git
