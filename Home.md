@@ -7,3 +7,4 @@ Welcome to the Virtual Team-2 wiki!
 5. [Stashing with Visual Git](https://github.com/uvicgse/project-virtual-team-2/wiki/Stashing-with-Visual-Git)
 6. [Issues Template](https://github.com/uvicgse/project-virtual-team-2/wiki/Issues-Template)
 7. [Drag and Drop Research](https://github.com/uvicgse/project-virtual-team-2/wiki/Drag-and-Drop-Reseach)
+8. [Project Setup](https://github.com/uvicgse/project-virtual-team-2/wiki/Project-Setup)
