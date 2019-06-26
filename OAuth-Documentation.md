@@ -15,6 +15,8 @@ OAuth helps us in creating a secure passage for our access as compared to basic 
 **UI of Application with OAuth**   
 ![after UI](https://user-images.githubusercontent.com/28711417/59329637-2ed8dc00-8ca4-11e9-8314-64038c913033.JPG)
 
+**Note**
+For future developers, you might also want to consider using another method/library to store Oauth app client id and secret in a more secure way. The current client id and secret will be revoked and for testing purposes please create your own Oauth app from https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/
 
 **Useful links for OAuth Implementation:**  
 1. [OAuth using Express](https://auth0.com/blog/securing-electron-applications-with-openid-connect-and-oauth-2/)
